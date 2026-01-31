@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="quiz-page">
+  <div class="quiz-card">
+
+    {% if paso == "clase" %}
+    <div class="progress">Step 1 of 2</div>
+
+    <h1>Choose your challenge</h1>
+    <p class="subtitle">What do you want to practice today?</p>
+
+    <form method="POST">
+      <label>Category</label>
+      <select name="clase" required>
+        <option value="verbs">Verbs</option>
+        <option value="animals">Animals</option>
+        <option value="fruits">Fruits</option>
+      </select>
+
+      <button name="paso" value="dificultad">Continue</button>
+    </form>
+
+    {% elif paso == "dificultad" %}
+    <div class="progress">Step 2 of 2</div>
+
+    <h1>Select difficulty</h1>
+    <p class="subtitle">How hard do you want it?</p>
+
+    <form method="POST">
+      <input type="hidden" name="clase" value="{{ clase }}">
+
+      <label>Difficulty</label>
+      <select name="dificultad" required>
+        <option value="easy">Easy</option>
+        <option value="medium">Medium</option>
+        <option value="hard">Hard</option>
+      </select>
+
+      <button name="paso" value="preguntas">Start Game</button>
+    </form>
+    {% endif %}
+
+  </div>
+</div>
+{% endblock %}

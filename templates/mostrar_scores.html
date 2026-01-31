@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="scores-page">
+    <div class="scores-card">
+
+        <h1>Score History</h1>
+        <p class="subtitle">Your last games</p>
+
+        {% if scores %}
+        <ul class="scores-list">
+            {% for score in scores %}
+            <li class="score-item">
+                <div class="score-main">
+                    <span class="score-value">
+                        {{ score.score }} / {{ score.total }}
+                    </span>
+                    <span class="score-difficulty">
+                        {{ score.difficulty }}
+                    </span>
+                </div>
+
+                <div class="score-date">
+                    {{ score.created_at }}
+                </div>
+            </li>
+            {% endfor %}
+        </ul>
+        {% else %}
+        <p class="no-scores">No scores yet. Play a game!</p>
+        {% endif %}
+
+        <form action="{{ url_for('cuestionario') }}">
+            <button class="secondary-btn" type="submit">Play Again</button>
+        </form>
+
+    </div>
+</div>
+{% endblock %}

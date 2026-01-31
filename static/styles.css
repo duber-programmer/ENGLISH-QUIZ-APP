@@ -1,0 +1,500 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.auth-container {
+    background: #ffffff;
+    width: 100%;
+    max-width: 380px;
+    padding: 30px 25px;
+    border-radius: 12px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.auth-container h1 {
+    text-align: center;
+    color: #1e3c72;
+    margin-bottom: 5px;
+}
+
+.auth-container h2 {
+    text-align: center;
+    font-size: 15px;
+    font-weight: normal;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.auth-container label {
+    font-size: 14px;
+    color: #333;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.auth-container input {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 18px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.auth-container input:focus {
+    outline: none;
+    border-color: #1e3c72;
+}
+
+.auth-container button {
+    width: 100%;
+    padding: 12px;
+    background: #1e3c72;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.auth-container button:hover {
+    background: #16315f;
+}
+
+.auth-container .link {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.auth-container .link a {
+    color: #1e3c72;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.auth-container .link a:hover {
+    text-decoration: underline;
+}
+
+.error {
+    margin-top: 15px;
+    text-align: center;
+    color: #d63031;
+    font-size: 14px;
+}
+
+
+
+/* ===== formulario ===== */
+
+.quiz-page {
+    min-height: 100vh;
+    background: #f4f7fb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.quiz-card {
+    background: #ffffff;
+    width: 100%;
+    max-width: 500px;
+    padding: 35px 30px;
+    border-radius: 14px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+.quiz-card h1 {
+    text-align: center;
+    color: #2a5298;
+    margin-bottom: 10px;
+}
+
+.quiz-card p.subtitle {
+    text-align: center;
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.progress {
+    text-align: center;
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 20px;
+}
+
+.quiz-card label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #333;
+}
+
+.quiz-card select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 25px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.quiz-card button {
+    width: 100%;
+    padding: 12px;
+    background: #2a5298;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.quiz-card button:hover {
+    background: #1e3c72;
+}
+
+/* ===== GAME  ===== */
+
+.game-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ff512f, #dd2476);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.game-card {
+    background: #ffffff;
+    width: 100%;
+    max-width: 550px;
+    padding: 35px 30px;
+    border-radius: 16px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.25);
+}
+
+.game-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.game-header h2 {
+    color: #dd2476;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.game-header p {
+    color: #666;
+    font-size: 14px;
+}
+
+.question-box {
+    margin-bottom: 25px;
+}
+
+.question-box h3 {
+    font-size: 20px;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.game-card input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.game-card input:focus {
+    outline: none;
+    border-color: #dd2476;
+}
+
+.game-card button {
+    width: 100%;
+    padding: 14px;
+    background: #dd2476;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.game-card button:hover {
+    background: #c51e63;
+}
+
+.progress-text {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 13px;
+    color: #999;
+}
+
+
+
+
+
+/* ===== GAME (estudiar) ===== */
+
+@keyframes fadeSoft {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.game-card {
+    animation: fadeSoft 0.25s ease-in;
+}
+
+
+
+.game-card input[type="text"] {
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.game-card input[type="text"]:focus {
+    box-shadow: 0 0 0 3px rgba(221, 36, 118, 0.2);
+}
+
+
+.game-card button {
+    transition: background 0.3s, transform 0.1s, box-shadow 0.1s;
+}
+
+.game-card button:hover {
+    box-shadow: 0 8px 18px rgba(221, 36, 118, 0.35);
+}
+
+.game-card button:active {
+    transform: scale(0.97);
+}
+
+.progress-text {
+    letter-spacing: 0.5px;
+}
+
+@keyframes shake {
+    0% {
+        transform: translateX(0);
+    }
+
+    25% {
+        transform: translateX(-4px);
+    }
+
+    50% {
+        transform: translateX(4px);
+    }
+
+    75% {
+        transform: translateX(-4px);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+.game-card.error {
+    animation: shake 0.4s;
+}
+
+
+/* ===== RESULTADO ===== */
+
+.result-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1e1e2f, #2b1055);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.result-card {
+    background: #ffffff;
+    width: 100%;
+    max-width: 500px;
+    padding: 40px 30px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.35);
+    animation: fadeSoft 0.35s ease-in;
+}
+
+.result-card h1 {
+    color: #2b1055;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.result-card p {
+    color: #555;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.score {
+    font-size: 56px;
+    font-weight: bold;
+    color: #dd2476;
+    margin-bottom: 10px;
+}
+
+.score-text {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.result-card form {
+    margin-bottom: 12px;
+}
+
+.result-card button {
+    width: 100%;
+    padding: 14px;
+    background: #dd2476;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.1s;
+}
+
+.result-card button:hover {
+    background: #c51e63;
+}
+
+.result-card button:active {
+    transform: scale(0.97);
+}
+
+/* botón secundario */
+.result-card form:last-of-type button {
+    background: #2b1055;
+}
+
+.result-card form:last-of-type button:hover {
+    background: #1e1e2f;
+}
+
+
+
+/* ===== SCORES PAGE ===== */
+
+.scores-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1e1e2f, #2b1055);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.scores-card {
+    background: #ffffff;
+    width: 100%;
+    max-width: 600px;
+    padding: 35px 30px;
+    border-radius: 18px;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.35);
+    animation: fadeSoft 0.35s ease-in;
+}
+
+.scores-card h1 {
+    text-align: center;
+    color: #2b1055;
+    margin-bottom: 5px;
+}
+
+.scores-card .subtitle {
+    text-align: center;
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.scores-list {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 25px;
+}
+
+.score-item {
+    padding: 15px;
+    border-radius: 10px;
+    background: #f4f4f8;
+    margin-bottom: 12px;
+}
+
+.score-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.score-value {
+    font-weight: bold;
+    font-size: 18px;
+    color: #dd2476;
+}
+
+.score-difficulty {
+    font-size: 12px;
+    text-transform: uppercase;
+    color: #555;
+}
+
+.score-date {
+    font-size: 12px;
+    color: #777;
+    margin-top: 5px;
+}
+
+.no-scores {
+    text-align: center;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* Reusable secondary button */
+.secondary-btn {
+    width: 100%;
+    padding: 14px;
+    background: #2b1055;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.secondary-btn:hover {
+    background: #1e1e2f;
+}

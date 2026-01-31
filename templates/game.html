@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="game-page">
+    <div class="game-card">
+
+        <div class="game-header">
+            <h2>Challenge Mode</h2>
+            <p>Translate the word</p>
+        </div>
+
+        <form method="POST">
+            <div class="question-box">
+                <h3>{{ pregunta["pregunta"] }}</h3>
+            </div>
+
+            <input type="text" name="respuesta" placeholder="Type your answer..." required autofocus>
+
+            <button type="submit">Submit</button>
+        </form>
+
+        <div class="progress-text">
+            Question {{ numero }}
+        </div>
+
+    </div>
+</div>
+{% endblock %}

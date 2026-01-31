@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="auth-container">
+
+    <h1>English App</h1>
+    <h2>Create your account</h2>
+
+    <form method="POST">
+        <label>Username</label>
+        <input type="text" name="usuario" placeholder="Choose a username" required>
+
+        <label>Password</label>
+        <input type="password" name="contrasena" placeholder="Create a password" required>
+
+        <button type="submit">Register</button>
+    </form>
+
+    {% if error %}
+    <p class="error">{{ error }}</p>
+    {% endif %}
+
+    <div class="link">
+        <p>Already have an account?
+            <a href="{{ url_for('home') }}">Log in</a>
+        </p>
+    </div>
+
+</div>
+{% endblock %}
